@@ -3187,6 +3187,36 @@ const GLOBAL_DATA = {
                                 "可编辑图表",
                                 "学术可视化"
                         ]
+                },
+                {
+                        "num": 228,
+                        "name": "ChalkLee",
+                        "url": "https://github.com/seven0x16/chalklee",
+                        "description": "给老师用的开源本地题库与备课工具。支持将 PDF 扫描件、Word 与 LaTeX 转换为结构化可编辑试卷与讲义，支持本地文件检索与 AI 卷面直接改题、出题。",
+                        "stars": "3",
+                        "category_id": "teaching_prep",
+                        "category_name": "教案与备课工具",
+                        "tags": [
+                                "数学题库",
+                                "教案生成",
+                                "备课辅助",
+                                "AI出题"
+                        ]
+                },
+                {
+                        "num": 229,
+                        "name": "ppt-logic-architect",
+                        "url": "https://github.com/peiyigu97-ops/ppt-logic-architect",
+                        "description": "面向 Claude Code、Codex 等智能体工具的演示文稿逻辑架构师 Skill。在制作幻灯片前先从原始笔记、论文或数据中提炼核心论点与论证树，规划逐页结构与证据矩阵并进行逻辑审查。",
+                        "stars": "2",
+                        "category_id": "slide_generation",
+                        "category_name": "幻灯片生成与演示",
+                        "tags": [
+                                "PPT设计",
+                                "幻灯片",
+                                "AI智能体",
+                                "逻辑架构"
+                        ]
                 }
         ],
         "CATEGORIES": [
