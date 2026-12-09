@@ -1590,16 +1590,17 @@ const GLOBAL_DATA = {
                 },
                 {
                         "num": 119,
-                        "name": "RQLuo/MixTeX-Latex-OCR",
-                        "url": "https://github.com/RQLuo/MixTeX-Latex-OCR",
-                        "description": "多模态 LaTeX OCR 系统，支持图文混合识别与公式推理，能处理包含图片和手写标注的复杂文档。",
-                        "stars": "1.6k",
+                        "name": "MixTeX",
+                        "url": "https://mixtex.mineai.top/",
+                        "description": "MixTeX 是 RQLuo 开源的 LaTeX 公式识别项目，既提供可本地部署的 ONNX 模型，也有开箱即用的桌面客户端。截图、PDF 整页或框选区域即可在本机转成可编辑 LaTeX，模型随应用安装、识别不联网，支持中英文、表格与插图，结果可一键复制到 Word/WPS。开源仓库：https://github.com/RQLuo/MixTeX-Latex-OCR",
+                        "stars": "1.7k",
                         "category_id": "doc_conversion",
                         "category_name": "文档转换与内容解析",
                         "tags": [
-                                "OCR",
-                                "文档自动化",
-                                "数学建模"
+                                "公式识别",
+                                "LaTeX",
+                                "离线工具",
+                                "开源"
                         ]
                 },
                 {
