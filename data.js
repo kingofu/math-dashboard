@@ -3218,6 +3218,76 @@ const GLOBAL_DATA = {
                                 "AI智能体",
                                 "逻辑架构"
                         ]
+                },
+                {
+                        "num": 230,
+                        "name": "Handraw 手绘风格库",
+                        "url": "https://github.com/yang0/handraw-style",
+                        "description": "收录 365 种手绘与写实视觉风格、170 种排版图型（社媒卡、信息图、漫画分镜、IP 设计、电商）和 36 种单色主题色。选好风格编号、排版编号与主题色，即可得到经实测的中英双语生图提示词，直接粘到支持生图的 AI 工具出图，适合课件题图、科普长图与知识卡片。",
+                        "stars": "8.7k",
+                        "category_id": "visualization",
+                        "category_name": "数学可视化与动画生成",
+                        "tags": [
+                                "手绘风格",
+                                "提示词库",
+                                "排版模板"
+                        ]
+                },
+                {
+                        "num": 231,
+                        "name": "story-to-handdrawn-video",
+                        "url": "https://github.com/gnipbao/story-to-handdrawn-video",
+                        "description": "Agent Skill，把中文故事文案或一组有序图片做成 3:4 竖屏手绘动画，成片为无声 MP4 画面轨、可后期配音。流程覆盖分镜、插画生成、素材处理和 Remotion 渲染，内置 327 项风格资产，支持手写中文入画与卷页翻书效果。",
+                        "stars": "2.6k",
+                        "category_id": "visualization",
+                        "category_name": "数学可视化与动画生成",
+                        "tags": [
+                                "手绘动画",
+                                "分镜",
+                                "视频生成"
+                        ]
+                },
+                {
+                        "num": 232,
+                        "name": "Ian Xiaohei Scenes",
+                        "url": "https://github.com/helloianneo/ian-xiaohei-scenes",
+                        "description": "小黑 2.0 Codex Skill，把中文文章里的处境、压力、转折译成正文配图。公式为「小黑 + 真实物件 + 物理动作 + 短标签 + 留白」，提供 16:9 单幅与横版长卷两种模式，适合项目复盘、个人经历与方法论文章的插图。",
+                        "stars": "568",
+                        "category_id": "visualization",
+                        "category_name": "数学可视化与动画生成",
+                        "tags": [
+                                "配图",
+                                "中文内容",
+                                "Codex技能"
+                        ]
+                },
+                {
+                        "num": 233,
+                        "name": "WIBI Style",
+                        "url": "https://github.com/Vieeeeeee/wibi-style",
+                        "description": "71 个可单独安装的视觉风格 Skill，面向 Codex 等 Agent：选风格、发照片即可得到成品艺术图，不用写提示词或调参数。含 Python 工具与版本化技能包，提供在线试用。许可分层：工具 MIT，视觉素材仅限非商业使用。",
+                        "stars": "191",
+                        "category_id": "agent_integration",
+                        "category_name": "MCP/插件与技能集成",
+                        "tags": [
+                                "风格迁移",
+                                "照片转绘",
+                                "技能包"
+                        ]
+                },
+                {
+                        "num": 234,
+                        "name": "Gimi 配图",
+                        "url": "https://github.com/GiMi-Xiaomi/gimi-illustration-skill",
+                        "description": "面向中文内容的配图 Skill，输入正文即输出能讲清判断、流程、对比、状态的图。内置怪诞手绘、暖调绘本、产品方案三种画法，支持录入自定义 IP 角色、切换 16:9 或竖版、控制图内标题，适合长文、小红书图文与口播脚本。",
+                        "stars": "740",
+                        "category_id": "visualization",
+                        "category_name": "数学可视化与动画生成",
+                        "tags": [
+                                "配图",
+                                "IP角色",
+                                "中文内容"
+                        ]
                 }
         ],
         "CATEGORIES": [
