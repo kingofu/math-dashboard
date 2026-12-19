@@ -3303,6 +3303,21 @@ const GLOBAL_DATA = {
                                 "组卷",
                                 "备课"
                         ]
+                },
+                {
+                        "num": 236,
+                        "name": "DeepScientist",
+                        "url": "https://github.com/ResearAI/DeepScientist",
+                        "description": "本地优先的自主科研工作台：把选题、基线复现、实验轮次到论文成稿放在同一个本地工作区里持续推进。内置 Findings Memory、贝叶斯优化与 Research Map，可接入 Codex、Claude Code、Kimi Code、OpenCode 运行，过程可通过网页工作区、Canvas、文件和终端查看，并支持随时暂停与人工接管。",
+                        "stars": "3.4k",
+                        "category_id": "agent_framework",
+                        "category_name": "智能体框架与平台",
+                        "tags": [
+                                "自主科研",
+                                "智能体",
+                                "实验管理",
+                                "本地优先"
+                        ]
                 }
         ],
         "CATEGORIES": [
