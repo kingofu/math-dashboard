@@ -3288,6 +3288,21 @@ const GLOBAL_DATA = {
                                 "IP角色",
                                 "中文内容"
                         ]
+                },
+                {
+                        "num": 235,
+                        "name": "WeduBoard 教师白板",
+                        "url": "https://github.com/wy51ai/weduboard",
+                        "description": "面向教师的无限白板与教研工作台：在白板上写例题、画图或贴入题目截图，套索圈选后由 AI 识别并流式生成可审核的题卡，支持题目扩展树、确定性 AI 作图、课堂投屏、全屏组卷导出学生版/教师版。覆盖数学、物理、化学，支持题库批量导入与知识图谱，提供 Web 端与轻量桌面端。",
+                        "stars": "241",
+                        "category_id": "teaching_prep",
+                        "category_name": "教案与备课工具",
+                        "tags": [
+                                "白板",
+                                "题目生成",
+                                "组卷",
+                                "备课"
+                        ]
                 }
         ],
         "CATEGORIES": [
